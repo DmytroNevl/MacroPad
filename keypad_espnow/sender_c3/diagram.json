@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-c3-devkitm-1",
+      "id": "esp",
+      "top": 164.82,
+      "left": -205.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad1",
+      "top": -203.6,
+      "left": -268.5,
+      "attrs": { "columns": "3" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "keypad1:R1", "esp:4", "green", [] ],
+    [ "keypad1:R2", "esp:5", "green", [] ],
+    [ "keypad1:R3", "esp:6", "green", [] ],
+    [ "keypad1:R4", "esp:7", "green", [] ],
+    [ "keypad1:C1", "esp:0", "blue", [] ],
+    [ "keypad1:C2", "esp:1", "blue", [] ],
+    [ "keypad1:C3", "esp:3", "blue", [] ]
+  ],
+  "dependencies": {}
+}
